@@ -25,6 +25,8 @@ fim desta página).*
 | Tela de título | Cena da história |
 | ![Menu e mapa](imagens/fotos/05.jpg) | ![Membros do grupo](imagens/fotos/06.jpg) |
 | Menu, mapa e objetivo | Membros do grupo e equipamento |
+| ![Cidade Flutuante de Ryne](imagens/fotos/11.jpg) | ![Mensagem recebida](imagens/fotos/12.jpg) |
+| Cidade Flutuante de Ryne | Mensagem recebida |
 
 ## 📥 Download
 
