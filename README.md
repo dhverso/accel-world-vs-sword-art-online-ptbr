@@ -12,7 +12,7 @@ Tradução de fã do **Accel World VS. Sword Art Online** (PC, Steam).
 **Tradução completa para o português do Brasil**, com história, diálogos, legendas das batalhas, menus, missões,
 habilidades, itens, glossário do jogo e descrições em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Bandai Namco (veja o aviso legal no
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Bandai Namco (veja o aviso legal no
 fim desta página).*
 
 > ✅ O jogo inteiro está traduzido. Se achar algum problema, abra uma [issue](../../issues).
@@ -144,7 +144,7 @@ história e o jeito de falar de cada personagem, e testado no jogo. Se achar uma
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Bandai Namco, a Kadokawa ou qualquer outra empresa envolvida no jogo. O projeto
   não é oficial, nem aprovado ou apoiado por elas.
 - *Accel World VS. Sword Art Online* e todos os nomes, marcas e personagens pertencem aos seus donos (© REKI KAWAHARA /
