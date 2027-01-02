@@ -70,8 +70,7 @@ distribui o jogo.**
 
 - Pelo menos **500 MB livres** no disco do jogo. A tradução ocupa uns 110 MB.
 
-Feita e testada no Windows, na compilação **2076106** da Steam. No Linux, o instalador foi testado numa cópia de teste; no Steam Deck,
-**ainda não foi testado**.
+Feita e testada no Windows, na compilação **2076106** da Steam. No Linux, o instalador foi testado numa cópia de teste.
 
 ## 💾 Instalação
 
